@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Excursions Marrakech Everyday – Discover the best day trips from Marrakech: Ourika Valley, Ouzoud Waterfalls, Agafay Desert, Essaouira, Ait Ben Haddou & more. Book your adventure directly on WhatsApp.">
+  <title>Excursions Marrakech Everyday | Authentic Day Trips & Adventures</title>
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;800&family=DM+Sans:wght@400;500;600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span class="topbar-left">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s7-5.4 7-11.2A7 7 0 0 0 5 10.8C5 16.6 12 22 12 22Z"/><circle cx="12" cy="10.5" r="2.7"/></svg>
+        Marrakech, Morocco &bull; Departures every day
+      </span>
+      <div class="topbar-right">
+        <a class="topbar-phone" href="https://wa.me/017460729" id="topbarWa">
+          <svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884M20.52 3.449A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.423-8.452"/></svg>
+          WhatsApp: <strong id="topbarNumber">017460729</strong>
+        </a>
+        <div class="lang-switch" id="langSwitch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
+          <button type="button" class="lang-btn" data-lang="ar" aria-pressed="false" lang="ar">عربى</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#home" aria-label="Excursions Marrakech Everyday home">
+        <span class="brand-mark">
+          <img src="logo.png" alt="Excursions Marrakech Everyday logo" width="52" height="52">
+        </span>
+        <span class="brand-name">
+          <span class="brand-main">Excursions Marrakech</span>
+          <span class="brand-sub">Everyday</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a class="nav-link" href="#excursions">Excursions</a>
+        <a class="nav-link" href="#experience">The Experience</a>
+        <a class="nav-link" href="#about">Why Us</a>
+        <a class="nav-link" href="#reviews">Reviews</a>
+        <a class="nav-link" href="#faq">FAQ</a>
+        <a class="btn btn-primary btn-small nav-cta" href="#" id="navBookBtn">
+          <svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884M20.52 3.449A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.423-8.452"/></svg>
+          Book on WhatsApp
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-bg" aria-hidden="true">
+      <img src="https://images.unsplash.com/photo-1597212618440-806262de4f6b?auto=format&fit=crop&w=1800&q=80" alt="" class="hero-bg-img" fetchpriority="high" decoding="async">
+      <div class="hero-overlay"></div>
+      <div class="hero-overlay-bottom"></div>
+    </div>
+    <div class="hero-ornament hero-ornament-left" aria-hidden="true"></div>
+    <div class="hero-ornament hero-ornament-right" aria-hidden="true"></div>
+
+    <div class="container hero-inner">
+      <p class="eyebrow hero-eyebrow reveal">
+        <span class="eyebrow-line"></span>
+        <span>From Marrakech, with heart</span>
+        <span class="eyebrow-line"></span>
+      </p>
+      <h1 class="hero-title reveal">
+        <span class="hero-title-top">Discover the real Morocco</span>
+        <span class="hero-title-main">one <em>unforgettable</em> day at a time.</span>
+      </h1>
+      <p class="hero-lead reveal">
+        Handpicked day excursions from Marrakech &mdash; mountains, waterfalls, desert sunsets, and ancient kasbahs. 
+        Departures <strong>every single day</strong>, with friendly local guides and honest prices.
+      </p>
+      <div class="hero-actions reveal">
+        <a class="btn btn-primary" href="#excursions">
+          <span>Explore excursions</span>
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#" id="heroWaBtn">
+          <svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884M20.52 3.449A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.423-8.452"/></svg>
+          <span>Reserve on WhatsApp</span>
+        </a>
+      </div>
+
+      <div class="hero-trust reveal">
+        <div class="hero-trust-item">
+          <span class="hero-trust-num">Everyday</span>
+          <span class="hero-trust-label">departures</span>
+        </div>
+        <div class="hero-trust-divider"></div>
+        <div class="hero-trust-item">
+          <span class="hero-trust-num">100%</span>
+          <span class="hero-trust-label">local guides</span>
+        </div>
+        <div class="hero-trust-divider"></div>
+        <div class="hero-trust-item">
+          <span class="hero-trust-num">Free</span>
+          <span class="hero-trust-label">hotel pickup</span>
+        </div>
+        <div class="hero-trust-divider"></div>
+        <div class="hero-trust-item">
+          <span class="hero-trust-num">Direct</span>
+          <span class="hero-trust-label">WhatsApp booking</span>
+        </div>
+      </div>
+    </div>
+
+    <a class="hero-scroll" href="#excursions" aria-label="Scroll to excursions">
+      <span>Scroll</span>
+      <span class="hero-scroll-line"></span>
+    </a>
+  </section>  <!-- Trust bar -->
+  <div class="trust-bar">
+    <div class="container trust-bar-inner">
+      <div class="trust-item">
+        <span class="trust-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg>
+        </span>
+        <span class="trust-text"><strong>Daily departures</strong><small>Every day, all year</small></span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-6h6v6"/></svg>
+        </span>
+        <span class="trust-text"><strong>Hotel pickup</strong><small>From your riad or hotel</small></span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 8.8l6.5-.9L12 2Z"/></svg>
+        </span>
+        <span class="trust-text"><strong>Local experts</strong><small>Friendly Berber guides</small></span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3 20 6v5c0 5.25-3.4 7.9-8 10-4.6-2.1-8-4.75-8-10V6l8-3Z"/><path d="m9 12 2 2 4-5"/></svg>
+        </span>
+        <span class="trust-text"><strong>Honest prices</strong><small>No hidden fees</small></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Excursions -->
+  <section class="section section-excursions" id="excursions">
+    <div class="container">
+      <div class="section-head section-head-row reveal">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span><span>Our excursions</span></p>
+          <h2 class="section-title">Pick your next <span class="title-accent">adventure</span></h2>
+          <p class="section-lead">From the peaks of the Atlas to the shores of the Atlantic &mdash; each trip is a different side of Morocco, waiting for you.</p>
+        </div>
+        <div class="section-head-aside">
+          <span class="head-note">All excursions available <strong>every day</strong></span>
+        </div>
+      </div>
+
+      <div class="filters reveal" aria-label="Excursion filters">
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">All excursions</button>
+        <button class="filter-btn" data-filter="nature" aria-pressed="false">Nature & Mountains</button>
+        <button class="filter-btn" data-filter="desert" aria-pressed="false">Desert & Adventure</button>
+        <button class="filter-btn" data-filter="culture" aria-pressed="false">Culture & Coast</button>
+      </div>
+
+      <div class="excursions-grid" id="excursionsGrid">
+        <!-- Card 1: Ourika Valley -->
+        <article class="excursion-card reveal" data-category="nature">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=900&q=80" alt="Atlas Mountains landscape near Marrakech" loading="lazy" decoding="async">
+            <div class="card-media-overlay"></div>
+            <span class="card-badge">Bestseller</span>
+            <span class="card-duration">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg>
+              1 Day
+            </span>
+          </div>
+          <div class="card-body">
+            <p class="card-tag">Nature & Mountains</p>
+            <h3 class="card-title">Ourika Valley & Atlas Mountains</h3>
+            <p class="card-text">Escape the city into lush valleys, traditional Berber villages, and the refreshing Setti Fatma waterfalls. A perfect breath of mountain air.</p>
+            <ul class="card-highlights">
+              <li><span class="dot"></span>Berber village visit</li>
+              <li><span class="dot"></span>Setti Fatma waterfalls</li>
+              <li><span class="dot"></span>Argan cooperative stop</li>
+            </ul>
+            <div class="card-footer">
+              <div class="card-price">
+                <span class="price-from">From</span>
+                <span class="price-value">€25</span>
+                <span class="price-unit">/ person</span>
+              </div>
+              <button class="btn btn-primary btn-small js-reserve" data-excursion="Ourika Valley & Atlas Mountains" data-price="from €25/person">
+                Reserve
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: Ouzoud -->
+        <article class="excursion-card reveal" data-category="nature">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=900&q=80" alt="Spectacular waterfall in nature" loading="lazy" decoding="async">
+            <div class="card-media-overlay"></div>
+            <span class="card-badge card-badge-soft">Nature's wonder</span>
+            <span class="card-duration">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg>
+              1 Day
+            </span>
+          </div>
+          <div class="card-body">
+            <p class="card-tag">Nature & Mountains</p>
+            <h3 class="card-title">Ouzoud Waterfalls</h3>
+            <p class="card-text">Witness the highest waterfalls in North Africa, plunging 110 meters into a lush canyon. Meet playful Barbary monkeys and enjoy a rainbow-lit view.</p>
+            <ul class="card-highlights">
+              <li><span class="dot"></span>110m waterfalls</li>
+              <li><span class="dot"></span>Wild monkeys</li>
+              <li><span class="dot"></span>Boat ride at the bottom</li>
+            </ul>
+            <div class="card-footer">
+              <div class="card-price">
+                <span class="price-from">From</span>
+                <span class="price-value">€30</span>
+                <span class="price-unit">/ person</span>
+              </div>
+              <button class="btn btn-primary btn-small js-reserve" data-excursion="Ouzoud Waterfalls" data-price="from €30/person">
+                Reserve
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3: Agafay Desert -->
+        <article class="excursion-card reveal" data-category="desert">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=900&q=80" alt="Desert landscape at golden hour" loading="lazy" decoding="async">
+            <div class="card-media-overlay"></div>
+            <span class="card-badge card-badge-warm">Sunset favorite</span>
+            <span class="card-duration">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg>
+              Half Day
+            </span>
+          </div>
+          <div class="card-body">
+            <p class="card-tag">Desert & Adventure</p>
+            <h3 class="card-title">Agafay Desert, Camel Ride & Sunset</h3>
+            <p class="card-text">The magic of the desert just 40 minutes from Marrakech. Ride a camel across rocky dunes and watch the sun melt behind the Atlas Mountains.</p>
+            <ul class="card-highlights">
+              <li><span class="dot"></span>Camel ride at sunset</li>
+              <li><span class="dot"></span>Mint tea in a desert camp</li>
+              <li><span class="dot"></span>Stunning Atlas views</li>
+            </ul>
+            <div class="card-footer">
+              <div class="card-price">
+                <span class="price-from">From</span>
+                <span class="price-value">€35</span>
+                <span class="price-unit">/ person</span>
+              </div>
+              <button class="btn btn-primary btn-small js-reserve" data-excursion="Agafay Desert, Camel Ride & Sunset" data-price="from €35/person">
+                Reserve
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4: Essaouira -->
+        <article class="excursion-card reveal" data-category="culture">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=900&q=80" alt="Atlantic ocean coast and blue sky" loading="lazy" decoding="async">
+            <div class="card-media-overlay"></div>
+            <span class="card-badge card-badge-blue">Coastal escape</span>
+            <span class="card-duration">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg>
+              1 Day
+            </span>
+          </div>
+          <div class="card-body">
+            <p class="card-tag">Culture & Coast</p>
+            <h3 class="card-title">Essaouira &ndash; The Windy City</h3>
+            <p class="card-text">A breezy Atlantic escape to the charming blue-and-white port city. Wander the medina, taste fresh seafood at the harbor, and feel the ocean breeze.</p>
+            <ul class="card-highlights">
+              <li><span class="dot"></span>UNESCO medina &amp; ramparts</li>
+              <li><span class="dot"></span>Fresh harbour seafood</li>
+              <li><span class="dot"></span>Argan trees &amp; goats on the way</li>
+            </ul>
+            <div class="card-footer">
+              <div class="card-price">
+                <span class="price-from">From</span>
+                <span class="price-value">€30</span>
+                <span class="price-unit">/ person</span>
+              </div>
+              <button class="btn btn-primary btn-small js-reserve" data-excursion="Essaouira - The Windy City (Day Trip)" data-price="from €30/person">
+                Reserve
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5: Ait Ben Haddou -->
+        <article class="excursion-card reveal" data-category="culture">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=900&q=80" alt="Traditional Moroccan architecture and kasbah" loading="lazy" decoding="async">
+            <div class="card-media-overlay"></div>
+            <span class="card-badge card-badge-earth">UNESCO site</span>
+            <span class="card-duration">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg>
+              1 Day
+            </span>
+          </div>
+          <div class="card-body">
+            <p class="card-tag">Culture & Coast</p>
+            <h3 class="card-title">Ait Ben Haddou &amp; Ouarzazate</h3>
+            <p class="card-text">Cross the High Atlas via the spectacular Tizi n'Tichka pass to the legendary fortified village of Ait Ben Haddou, a UNESCO World Heritage gem.</p>
+            <ul class="card-highlights">
+              <li><span class="dot"></span>Tizi n'Tichka pass (2,260m)</li>
+              <li><span class="dot"></span>UNESCO kasbah village</li>
+              <li><span class="dot"></span>Atlas Studios &amp; Ouarzazate</li>
+            </ul>
+            <div class="card-footer">
+              <div class="card-price">
+                <span class="price-from">From</span>
+                <span class="price-value">€35</span>
+                <span class="price-unit">/ person</span>
+              </div>
+              <button class="btn btn-primary btn-small js-reserve" data-excursion="Ait Ben Haddou & Ouarzazate" data-price="from €35/person">
+                Reserve
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 6: Quad / Buggy -->
+        <article class="excursion-card reveal" data-category="desert">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=900&q=80" alt="Hot air balloons over a scenic landscape" loading="lazy" decoding="async">
+            <div class="card-media-overlay"></div>
+            <span class="card-badge card-badge-warm">Unforgettable</span>
+            <span class="card-duration">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg>
+              Half Day
+            </span>
+          </div>
+          <div class="card-body">
+            <p class="card-tag">Desert & Adventure</p>
+            <h3 class="card-title">Palmeraie Quad &amp; Camel Adventure</h3>
+            <p class="card-text">Double the thrill: ride a quad through the palm groves of Marrakech, then slow down with a peaceful camel trek and traditional mint tea.</p>
+            <ul class="card-highlights">
+              <li><span class="dot"></span>Quad biking in the Palmeraie</li>
+              <li><span class="dot"></span>Camel ride &amp; mint tea</li>
+              <li><span class="dot"></span>Safety gear included</li>
+            </ul>
+            <div class="card-footer">
+              <div class="card-price">
+                <span class="price-from">From</span>
+                <span class="price-value">€40</span>
+                <span class="price-unit">/ person</span>
+              </div>
+              <button class="btn btn-primary btn-small js-reserve" data-excursion="Palmeraie Quad & Camel Adventure" data-price="from €40/person">
+                Reserve
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="excursions-note reveal">
+        <div class="excursions-note-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <div class="excursions-note-body">
+          <p class="excursions-note-title">Looking for something else?</p>
+          <p class="excursions-note-text">We also arrange private tours, 3 Valleys trips, Imlil, Ouarzazate overnight, and custom itineraries. Just tell us your dream day &mdash; we&rsquo;ll make it happen.</p>
+        </div>
+        <a class="btn btn-outline" href="#" id="customTourBtn">Ask on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+  <!-- The Experience / How it works -->
+  <section class="section section-experience" id="experience">
+    <div class="container">
+      <div class="section-head section-head-center reveal">
+        <p class="eyebrow eyebrow-center"><span class="eyebrow-line"></span><span>The experience</span><span class="eyebrow-line"></span></p>
+        <h2 class="section-title">More than a trip. <span class="title-accent">A real memory.</span></h2>
+        <p class="section-lead">We believe the best journeys are simple, human, and full of small moments you&rsquo;ll talk about for years.</p>
+      </div>
+
+      <div class="experience-grid">
+        <div class="experience-visual reveal">
+          <div class="experience-photo experience-photo-main">
+            <img src="https://images.unsplash.com/photo-1539020140153-e479b8c22e70?auto=format&fit=crop&w=1000&q=80" alt="Moroccan architecture and warm colors in Marrakech" loading="lazy" decoding="async">
+          </div>
+          <div class="experience-photo experience-photo-inset">
+            <img src="https://images.unsplash.com/photo-1489749798305-4fea3ae63d43?auto=format&fit=crop&w=700&q=80" alt="Camel in the Moroccan desert" loading="lazy" decoding="async">
+          </div>
+          <div class="experience-badge">
+            <span class="experience-badge-top">Since</span>
+            <span class="experience-badge-main">Everyday</span>
+            <span class="experience-badge-bottom">Marrakech &bull; Morocco</span>
+          </div>
+        </div>
+
+        <div class="experience-content reveal">
+          <div class="step">
+            <div class="step-num">01</div>
+            <div class="step-body">
+              <h3 class="step-title">Choose your escape</h3>
+              <p class="step-text">Browse our handpicked excursions and pick the one that calls to you &mdash; mountains, desert, waterfalls, or the sea.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">02</div>
+            <div class="step-body">
+              <h3 class="step-title">Reserve in one message</h3>
+              <p class="step-text">Tap the WhatsApp button, tell us the date and number of people. We confirm quickly, personally &mdash; no complicated forms.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">03</div>
+            <div class="step-body">
+              <h3 class="step-title">We pick you up</h3>
+              <p class="step-text">Relax. We collect you from your hotel or riad in Marrakech and take care of everything for the day.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">04</div>
+            <div class="step-body">
+              <h3 class="step-title">Live the moment</h3>
+              <p class="step-text">Soak in the views, taste the food, meet the people. Come back with stories &mdash; and maybe a little Sahara sand in your shoes.</p>
+            </div>
+          </div>
+
+          <div class="experience-cta">
+            <a class="btn btn-primary" href="#booking">
+              <span>Book your excursion</span>
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <p class="experience-cta-note">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.11 4.14 2 2 0 0 1 3.09 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92Z"/></svg>
+              Fast reply on WhatsApp
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why us -->
+  <section class="section section-about" id="about">
+    <div class="container about-grid">
+      <div class="about-content reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span><span>Why travel with us</span></p>
+        <h2 class="section-title">Born in Marrakech. <span class="title-accent">Made for travelers.</span></h2>
+        <p class="about-lead">Excursions Marrakech Everyday is a local team passionate about sharing the beauty, culture, and warmth of our home. We don&rsquo;t just show you places &mdash; we welcome you into them.</p>
+        <p class="about-text">Whether it&rsquo;s your first time in Morocco or your tenth, we craft each day with care: comfortable transport, authentic stops, and the kind of local knowledge you won&rsquo;t find in a guidebook.</p>
+
+        <div class="about-features">
+          <div class="about-feature">
+            <div class="about-feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <h4>Small groups, big feeling</h4>
+              <p>A friendly atmosphere where you&rsquo;re never just a number.</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s7-5.4 7-11.2A7 7 0 0 0 5 10.8C5 16.6 12 22 12 22Z"/><circle cx="12" cy="10.5" r="2.7"/></svg>
+            </div>
+            <div>
+              <h4>Picked up at your door</h4>
+              <p>Free pickup &amp; drop-off from your hotel or riad in Marrakech.</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <div>
+              <h4>Direct &amp; personal</h4>
+              <p>Talk to us on WhatsApp &mdash; real answers, real people, fast.</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            </div>
+            <div>
+              <h4>Available every day</h4>
+              <p>Spontaneous plan? We run excursions every single day of the week.</p>
+            </div>
+          </div>
+        </div>
+
+        <a class="btn btn-primary" href="#" id="aboutWaBtn">
+          <svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884M20.52 3.449A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.423-8.452"/></svg>
+          <span>Chat with us on WhatsApp</span>
+        </a>
+      </div>
+
+      <div class="about-visual reveal">
+        <div class="about-photo-card">
+          <img src="https://images.unsplash.com/photo-1569383746724-6f1b882b8f46?auto=format&fit=crop&w=1000&q=80" alt="Colorful Moroccan street and traditional details" loading="lazy" decoding="async">
+          <div class="about-photo-caption">
+            <span class="about-photo-caption-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s7-5.4 7-11.2A7 7 0 0 0 5 10.8C5 16.6 12 22 12 22Z"/><circle cx="12" cy="10.5" r="2.7"/></svg>
+            </span>
+            <span>Based in the heart of Marrakech</span>
+          </div>
+        </div>
+        <div class="about-float-card">
+          <p class="about-float-quote">&ldquo;The best way to know Morocco is to feel it &mdash; the mountains, the mint tea, the laughter.&rdquo;</p>
+          <p class="about-float-sign">&mdash; Your local team</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Scenic banner -->
+  <section class="banner" aria-label="Scenic Moroccan landscape">
+    <div class="banner-bg" aria-hidden="true">
+      <img src="https://images.unsplash.com/photo-1473580044384-7ba9967e16a0?auto=format&fit=crop&w=1800&q=80" alt="" loading="lazy" decoding="async">
+      <div class="banner-overlay"></div>
+    </div>
+    <div class="container banner-inner">
+      <p class="eyebrow eyebrow-light eyebrow-center reveal"><span class="eyebrow-line"></span><span>Morocco is calling</span><span class="eyebrow-line"></span></p>
+      <h2 class="banner-title reveal">Sunrise in the mountains.<br><span class="banner-title-accent">Sunset in the desert.</span></h2>
+      <p class="banner-text reveal">All in one day, from Marrakech. Your next story starts here.</p>
+      <a class="btn btn-primary reveal" href="#" id="bannerWaBtn">
+        <svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884M20.52 3.449A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.423-8.452"/></svg>
+        <span>Plan my day on WhatsApp</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="section section-reviews" id="reviews">
+    <div class="container">
+      <div class="section-head section-head-center reveal">
+        <p class="eyebrow eyebrow-center"><span class="eyebrow-line"></span><span>Happy travelers</span><span class="eyebrow-line"></span></p>
+        <h2 class="section-title">Memories our guests <span class="title-accent">love to share</span></h2>
+        <p class="section-lead">Real words from travelers who explored Morocco with us.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card reveal">
+          <div class="review-stars" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5L5.2 16.9l.9-5.4L2.2 7.7l5.4-.8L10 2z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5L5.2 16.9l.9-5.4L2.2 7.7l5.4-.8L10 2z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5L5.2 16.9l.9-5.4L2.2 7.7l5.4-.8L10 2z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5L5.2 16.9l.9-5.4L2.2 7.7l5.4-.8L10 2z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5L5.2 16.9l.9-5.4L2.2 7.7l5.4-.8L10 2z"/></svg>
+          </div>
+          <p class="review-text">&ldquo;The Ourika Valley trip was the highlight of our stay in Marrakech. Our guide was so kind and knowledgeable, and the waterfalls were beautiful. Booking on WhatsApp was super easy!&rdquo;</p>
+          <div class="review-author">
+            <span class="review-avatar" aria-hidden="true">S</span>
+            <div>
+              <p class="review-name">Sarah M.</p>
+              <p class="review-meta">Ourika Valley excursion</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-stars" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5L5.2 16.9l.9-5.4L2.2 7.7l5.4-.8L10 2z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5L5.2 16.9l.9-5.4L2.2 7.7l5.4-.8L10 2z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5L5.2 16.9l.9-5.4L2.2 7.7l5.4-.8L10 2z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5L5.2 16.9l.9-5.4L2.2 7.7l5.4-.8L10 2z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5L5.2 16.9l.9-5.4L2.2 7.7l5.4-.8L10 2z"/></svg>
+          </div>
+          <p class="review-text">&ldquo;We did the Agafay desert sunset with camel ride &mdash; absolutely magical. Everything was well organized, pickup was on time, and the team was so friendly. Highly recommended!&rdquo;</p>
+          <div class="review-author">
+            <span class="review-avatar" aria-hidden="true">L</span>
+            <div>
+              <p class="review-name">Luca &amp; Anna</p>
+              <p class="review-meta">Agafay Desert sunset</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-stars" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5L5.2 16.9l.9-5.4L2.2 7.7l5.4-.8L10 2z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5L5.2 16.9l.9-5.4L2.2 7.7l5.4-.8L10 2z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5L5.2 16.9l.9-5.4L2.2 7.7l5.4-.8L10 2z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5L5.2 16.9l.9-5.4L2.2 7.7l5.4-.8L10 2z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5L5.2 16.9l.9-5.4L2.2 7.7l5.4-.8L10 2z"/></svg>
+          </div>
+          <p class="review-text">&ldquo;A perfect day in Essaouira! The driver was punctual, the car was comfortable, and we had plenty of time to explore. Great price for such a nice experience. Thank you!&rdquo;</p>
+          <div class="review-author">
+            <span class="review-avatar" aria-hidden="true">J</span>
+            <div>
+              <p class="review-name">James T.</p>
+              <p class="review-meta">Essaouira day trip</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- Booking / Reservation -->
+  <section class="section section-booking" id="booking">
+    <div class="container booking-grid">
+      <div class="booking-intro reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span><span>Reserve your spot</span></p>
+        <h2 class="section-title">Ready for an <span class="title-accent">unforgettable day?</span></h2>
+        <p class="booking-lead">Send us your details and we&rsquo;ll confirm your reservation directly on WhatsApp. Fast, simple, and personal &mdash; just the way it should be.</p>
+
+        <div class="booking-points">
+          <div class="booking-point">
+            <span class="booking-point-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+            </span>
+            <span><strong>Quick confirmation</strong> &mdash; we reply as soon as possible</span>
+          </div>
+          <div class="booking-point">
+            <span class="booking-point-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+            </span>
+            <span><strong>No online payment needed</strong> &mdash; reserve now, pay later</span>
+          </div>
+          <div class="booking-point">
+            <span class="booking-point-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+            </span>
+            <span><strong>Free cancellation</strong> &mdash; plans change, we understand</span>
+          </div>
+          <div class="booking-point">
+            <span class="booking-point-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+            </span>
+            <span><strong>Every day departures</strong> &mdash; pick the date that suits you</span>
+          </div>
+        </div>
+
+        <div class="booking-direct">
+          <p class="booking-direct-label">Or message us directly</p>
+          <a class="booking-direct-number" href="#" id="contactWaBtn">
+            <span class="booking-direct-wa">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884M20.52 3.449A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.423-8.452"/></svg>
+            </span>
+            <span class="booking-direct-digits" data-wa-display>017460729</span>
+          </a>
+          <p class="booking-direct-sub">Click the number to open WhatsApp</p>
+        </div>
+      </div>
+
+      <div class="booking-card reveal">
+        <div class="booking-card-head">
+          <h3 class="booking-card-title">Request a reservation</h3>
+          <p class="booking-card-sub">Fill this in and we&rsquo;ll receive it on WhatsApp.</p>
+        </div>
+
+        <form class="booking-form" id="bookingForm" novalidate>
+          <div class="field">
+            <label class="field-label" for="fName">Full name <span class="req">*</span></label>
+            <input class="field-input" type="text" id="fName" name="name" placeholder="Your name" required autocomplete="name">
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label class="field-label" for="fPhone">Phone number <span class="opt">(optional)</span></label>
+              <input class="field-input" type="tel" id="fPhone" name="phone" placeholder="+212 ..." autocomplete="tel">
+            </div>
+            <div class="field">
+              <label class="field-label" for="fGuests">Number of people <span class="req">*</span></label>
+              <select class="field-input field-select" id="fGuests" name="guests" required>
+                <option value="" disabled selected>Select</option>
+                <option value="1 person">1 person</option>
+                <option value="2 people">2 people</option>
+                <option value="3 people">3 people</option>
+                <option value="4 people">4 people</option>
+                <option value="5 people">5 people</option>
+                <option value="6 people">6 people</option>
+                <option value="7+ people">7+ people</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="fExcursion">Choose an excursion <span class="req">*</span></label>
+            <select class="field-input field-select" id="fExcursion" name="excursion" required>
+              <option value="" disabled selected>Select an excursion</option>
+              <option value="Ourika Valley & Atlas Mountains">Ourika Valley & Atlas Mountains (from €25)</option>
+              <option value="Ouzoud Waterfalls">Ouzoud Waterfalls (from €30)</option>
+              <option value="Agafay Desert, Camel Ride & Sunset">Agafay Desert, Camel Ride & Sunset (from €35)</option>
+              <option value="Essaouira - The Windy City">Essaouira - The Windy City (from €30)</option>
+              <option value="Ait Ben Haddou & Ouarzazate">Ait Ben Haddou & Ouarzazate (from €35)</option>
+              <option value="Palmeraie Quad & Camel Adventure">Palmeraie Quad & Camel Adventure (from €40)</option>
+              <option value="Custom / Private tour">Custom / Private tour</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="fDate">Preferred date <span class="req">*</span></label>
+            <input class="field-input" type="date" id="fDate" name="date" required>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="fNotes">Message <span class="opt">(optional)</span></label>
+            <textarea class="field-input field-textarea" id="fNotes" name="notes" rows="3" placeholder="Hotel pickup location, special requests, questions..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block btn-submit">
+            <svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884M20.52 3.449A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.423-8.452"/></svg>
+            <span>Send reservation on WhatsApp</span>
+          </button>
+          <p class="form-note">By sending, you&rsquo;ll be redirected to WhatsApp with your reservation message ready to go.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-faq" id="faq">
+    <div class="container faq-layout">
+      <div class="faq-intro reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span><span>Good to know</span></p>
+        <h2 class="section-title">Frequently asked <span class="title-accent">questions</span></h2>
+        <p class="section-lead">Everything you need to know before you go. Still have a question? We&rsquo;re just a WhatsApp message away.</p>
+        <a class="btn btn-outline" href="#" id="faqWaBtn">Ask us anything</a>
+      </div>
+
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-question-text">How do I book an excursion?</span>
+            <span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg></span>
+          </button>
+          <div class="faq-answer" style="max-height:0px;">
+            <div class="faq-answer-inner">
+              <p>Simply click any &ldquo;Reserve on WhatsApp&rdquo; button on this page, or fill in the reservation form. Your message will open in WhatsApp with all the details &mdash; just hit send! We&rsquo;ll reply quickly to confirm your booking.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-question-text">Do you run excursions every day?</span>
+            <span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg></span>
+          </button>
+          <div class="faq-answer" style="max-height:0px;">
+            <div class="faq-answer-inner">
+              <p>Yes! All our excursions are available every day, all year round. Just tell us your preferred date and we&rsquo;ll arrange everything for you.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-question-text">Is hotel pickup included?</span>
+            <span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg></span>
+          </button>
+          <div class="faq-answer" style="max-height:0px;">
+            <div class="faq-answer-inner">
+              <p>Yes, we offer free pickup and drop-off from your hotel or riad in Marrakech. When you book, just share your accommodation name or address and we&rsquo;ll handle the rest.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-question-text">How do I pay?</span>
+            <span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg></span>
+          </button>
+          <div class="faq-answer" style="max-height:0px;">
+            <div class="faq-answer-inner">
+              <p>No advance payment is required to reserve. You can pay on the day of the excursion. We&rsquo;ll confirm the exact price and details with you on WhatsApp before your trip.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-question-text">Can you arrange private or custom tours?</span>
+            <span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg></span>
+          </button>
+          <div class="faq-answer" style="max-height:0px;">
+            <div class="faq-answer-inner">
+              <p>Absolutely. If you want a private excursion, a custom itinerary, or a multi-day trip, send us a message on WhatsApp with your ideas. We love creating tailor-made experiences.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-question-text">What should I bring?</span>
+            <span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg></span>
+          </button>
+          <div class="faq-answer" style="max-height:0px;">
+            <div class="faq-answer-inner">
+              <p>We recommend comfortable shoes, sunscreen, sunglasses, a hat, and a camera. For mountain or waterfall trips, bring a light jacket. For desert trips, a scarf is handy. We&rsquo;ll share any specific tips when you book.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-mark">
+          <img src="logo.png" alt="Excursions Marrakech Everyday logo" width="56" height="56">
+        </div>
+        <h3 class="footer-brand-name">Excursions Marrakech <span>Everyday</span></h3>
+        <p class="footer-tagline">Authentic day trips from the Red City. Every day, with heart.</p>
+        <div class="footer-social">
+          <a class="footer-social-link" href="#" id="footerWa" aria-label="WhatsApp" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884M20.52 3.449A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.423-8.452"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-title">Excursions</h4>
+        <ul class="footer-links">
+          <li><a href="#excursions" class="footer-link" data-filter-link="nature">Ourika Valley</a></li>
+          <li><a href="#excursions" class="footer-link" data-filter-link="nature">Ouzoud Waterfalls</a></li>
+          <li><a href="#excursions" class="footer-link" data-filter-link="desert">Agafay Desert Sunset</a></li>
+          <li><a href="#excursions" class="footer-link" data-filter-link="culture">Essaouira Day Trip</a></li>
+          <li><a href="#excursions" class="footer-link" data-filter-link="culture">Ait Ben Haddou</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-title">Discover</h4>
+        <ul class="footer-links">
+          <li><a href="#experience" class="footer-link">The Experience</a></li>
+          <li><a href="#about" class="footer-link">Why Choose Us</a></li>
+          <li><a href="#reviews" class="footer-link">Reviews</a></li>
+          <li><a href="#faq" class="footer-link">FAQ</a></li>
+          <li><a href="#booking" class="footer-link">Book Now</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-title">Contact & Reservation</h4>
+        <ul class="footer-contact">
+          <li>
+            <span class="footer-contact-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884M20.52 3.449A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.423-8.452"/></svg>
+            </span>
+            <div>
+              <span class="footer-contact-label">WhatsApp (direct)</span>
+              <a class="footer-contact-value" href="#" id="footerWaText" data-wa-display>017460729</a>
+            </div>
+          </li>
+          <li>
+            <span class="footer-contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.11 4.14 2 2 0 0 1 3.09 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92Z"/></svg>
+            </span>
+            <div>
+              <span class="footer-contact-label">Phone</span>
+              <a class="footer-contact-value" href="tel:017460729" id="contactPhoneLink">017460729</a>
+            </div>
+          </li>
+          <li>
+            <span class="footer-contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s7-5.4 7-11.2A7 7 0 0 0 5 10.8C5 16.6 12 22 12 22Z"/><circle cx="12" cy="10.5" r="2.7"/></svg>
+            </span>
+            <div>
+              <span class="footer-contact-label">Location</span>
+              <span class="footer-contact-value">Marrakech, Morocco</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p class="footer-copy">&copy; 2026 Excursions Marrakech Everyday. All rights reserved.</p>
+        <p class="footer-made">Made with <span class="footer-heart" aria-label="love">&hearts;</span> in Marrakech</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a class="floating-wa" href="#" id="floatingWa" aria-label="Book on WhatsApp" target="_blank" rel="noopener">
+    <span class="floating-wa-label">Book on WhatsApp</span>
+    <span class="floating-wa-icon">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884M20.52 3.449A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.423-8.452"/></svg>
+    </span>
+  </a>
+
+  <script src="i18n.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
