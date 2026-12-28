@@ -158,9 +158,9 @@
     "fr": "De courtes vidéos des lieux que vous visiterez vraiment — touchez une vignette pour voir chaque aventure.",
     "ar": "مقاطع قصيرة من الأماكن التي ستزورها فعلياً — اضغط على صورة مصغّرة لمشاهدة كل مغامرة."
   },
-  "7 short clips": {
-    "fr": "7 courtes vidéos",
-    "ar": "7 مقاطع قصيرة"
+  "9 short clips": {
+    "fr": "9 courtes vidéos",
+    "ar": "9 مقاطع قصيرة"
   },
   "• real places, real activities": {
     "fr": "• lieux réels, activités réelles",
@@ -374,9 +374,9 @@
     "fr": "Vous cherchez autre chose ?",
     "ar": "تبحث عن شيء آخر؟"
   },
-  "We also arrange private tours, 3 Valleys trips, Imlil, Ouarzazate overnight, and custom itineraries. Just tell us your dream day — we’ll make it happen.": {
-    "fr": "Nous organisons aussi des visites privées, les 3 Vallées, Imlil, une nuit à Ouarzazate et des itinéraires sur mesure. Dites-nous votre journée idéale — nous la réaliserons.",
-    "ar": "ننظّم أيضًا جولات خاصة ورحلات الوديان الثلاثة وإمل ونهاية أسبوع في ورزازات وبرامج مخصصة. أخبرنا بيومك المثالي — سنحققه لك."
+  "We also arrange private tours, 3 Valleys trips, Fes desert extensions, and custom itineraries. Just tell us your dream day — we’ll make it happen.": {
+    "fr": "Nous organisons aussi des visites privées, les 3 Vallées, des extensions désert vers Fès et des itinéraires sur mesure. Dites-nous votre journée idéale — nous la réaliserons.",
+    "ar": "ننظّم أيضًا جولات خاصة ورحلات الوديان الثلاثة وامتدادات صحراوية إلى فاس وبرامج مخصصة. أخبرنا بيومك المثالي — سنحققه لك."
   },
   "Ask on WhatsApp": {
     "fr": "Demander sur WhatsApp",
@@ -881,16 +881,112 @@
   "in Marrakech": {
     "fr": "à Marrakech",
     "ar": "في مراكش"
-  }
+  },
+
+  /* ---- New destinations & offers (2026) ---- */
+  "Mountain escape": { "fr": "Évasion montagne", "ar": "هروب جبلي" },
+  "Waterfall hike": { "fr": "Rando cascades", "ar": "نزهة الشلالات" },
+  "Atlantic resort": { "fr": "Station atlantique", "ar": "منتجع أطلسي" },
+  "Iconic landmark": { "fr": "Monument emblématique", "ar": "معلم أيقوني" },
+  "Sunrise special": { "fr": "Spécial lever du soleil", "ar": "عرض الشروق" },
+  "2 nights included": { "fr": "2 nuits incluses", "ar": "ليلتان مشمولتان" },
+  "3 Days / 2 Nights": { "fr": "3 jours / 2 nuits", "ar": "3 أيام / ليلتان" },
+  "1 Long Day": { "fr": "Longue journée", "ar": "يوم طويل" },
+
+  "Imlil & High Atlas Mountains": {
+    "fr": "Imlil & montagnes du Haut Atlas",
+    "ar": "إمل وجبال الأطلس العالي"
+  },
+  "Walk through terraced Berber villages at the foot of Mount Toubkal, share mint tea with locals, and breathe the crisp air of the High Atlas.": {
+    "fr": "Baladez dans des villages berbères en terrasses au pied du Toubkal, partagez un thé à la menthe avec les habitants et respirez l'air pur du Haut Atlas.",
+    "ar": "تجوّل في قرى أمازيغية مدرّجة عند سفح جبل توبقال، وشارك شاي النعناع مع الأهالي، واستنشق هواء الأطلس العالي المنعش."
+  },
+  "Guided walk in Aroumd village": { "fr": "Balade guidée dans le village d'Aroumd", "ar": "جولة إرشادية في قرية أرومد" },
+  "Mount Toubkal panorama": { "fr": "Panorama sur le mont Toubkal", "ar": "إطلالة على جبل توبقال" },
+  "Mint tea with Berber families": { "fr": "Thé à la menthe avec des familles berbères", "ar": "شاي النعناع مع عائلات أمازيغية" },
+
+  "Setti Fatma Waterfalls & Ourika": {
+    "fr": "Cascades de Setti Fatma & Ourika",
+    "ar": "شلالات ستي فاطمة وأوريكا"
+  },
+  "Follow the Ourika River to the seven cascades of Setti Fatma on a guided mountain hike past Berber villages and cool natural pools.": {
+    "fr": "Suivez l'oued Ourika jusqu'aux sept cascades de Setti Fatma lors d'une randonnée encadrée entre villages berbères et piscines naturelles fraîches.",
+    "ar": "اتبع نهر أوريكا إلى شلالات ستي فاطمة السبعة في رحلة مشي إرشادية بين القرى الأمازيغية والبرك الطبيعية المنعشة."
+  },
+  "Seven mountain cascades": { "fr": "Sept cascades de montagne", "ar": "سبعة شلالات جبلية" },
+  "Riverside Berber villages": { "fr": "Villages berbères au bord de l'oued", "ar": "قرى أمازيغية على ضفاف النهر" },
+  "Local mountain guide": { "fr": "Guide local de montagne", "ar": "مرشد جبلي محلي" },
+
+  "Agadir Beach & Marina Day Trip": {
+    "fr": "Excursion plage & marina d'Agadir",
+    "ar": "رحلة شاطئ ومرسى أكادير"
+  },
+  "Head west for a full day of Atlantic sunshine — hilltop Kasbah Oufella views, the modern marina, long sandy beaches, and Souk El Had.": {
+    "fr": "Partez à l'ouest pour une journée entière de soleil atlantique — panorama depuis la kasbah Oufella, marina moderne, longues plages de sable et souk El Had.",
+    "ar": "توجّه غربًا ليوم كامل من شمس الأطلسي — إطلالة قصبة أوفيلا، المارينا الحديثة، الشواطئ الرملية الطويلة، وسوق الحاد."
+  },
+  "Kasbah Oufella panorama": { "fr": "Panorama de la kasbah Oufella", "ar": "إطلالة قصبة أوفيلا" },
+  "Marina & sandy beach": { "fr": "Marina & plage de sable", "ar": "المارينا والشاطئ الرملي" },
+  "Souk El Had market": { "fr": "Marché du souk El Had", "ar": "سوق الحاد" },
+
+  "Casablanca & Hassan II Mosque": {
+    "fr": "Casablanca & mosque Hassan II",
+    "ar": "الدار البيضاء ومسجد الحسن الثاني"
+  },
+  "Visit Morocco's largest city and its oceanfront landmark, then explore the Habous quarter, Ain Diab corniche, and art-deco centre.": {
+    "fr": "Découvrez la plus grande ville du Maroc et son monument en bord de mer, puis explorez le quartier Habous, la corniche Ain Diab et le centre art déco.",
+    "ar": "زر أكبر مدينة في المغرب ومعلمها المطل على البحر، ثم استكشف حي الحبوس وكورنيش عين الذئاب والوسط الفني."
+  },
+  "Hassan II Mosque oceanfront": { "fr": "Mosquée Hassan II en bord de mer", "ar": "مسجد الحسن الثاني على البحر" },
+  "Habous old quarter": { "fr": "Quartier ancien du Habous", "ar": "حي الحبوس القديم" },
+  "Ain Diab corniche": { "fr": "Corniche Ain Diab", "ar": "كورنيش عين الذئاب" },
+
+  "Hot Air Balloon over Marrakech": {
+    "fr": "Montgolfière au-dessus de Marrakech",
+    "ar": "رحلة منطاد فوق مراكش"
+  },
+  "Float above the Palmeraie and Atlas foothills at sunrise on a 45–60 minute flight, with Berber breakfast and flight certificate included.": {
+    "fr": "Planez au-dessus de la palmeraie et des contreforts de l'Atlas au lever du soleil pendant 45 à 60 minutes, avec petit-déjeuner berbère et certificat de vol inclus.",
+    "ar": "حلّق فوق بستان النخيل وسفوح الأطلس عند الشروق لمدة 45 إلى 60 دقيقة، مع فطور أمازيغي وشهادة طيران مشمولة."
+  },
+  "45–60 min sunrise flight": { "fr": "Vol de 45 à 60 min au lever du soleil", "ar": "طيران 45 إلى 60 دقيقة عند الشروق" },
+  "Berber breakfast": { "fr": "Petit-déjeuner berbère", "ar": "فطور أمازيغي" },
+  "Flight certificate": { "fr": "Certificat de vol", "ar": "شهادة طيران" },
+
+  "Merzouga Sahara Desert – 3 Days": {
+    "fr": "Sahara de Merzouga – 3 jours",
+    "ar": "صحراء مرزوغة – 3 أيام"
+  },
+  "Cross the High Atlas, Dades & Todra gorges to Erg Chebbi. Sunset camel ride, desert camp under the stars, and half board included.": {
+    "fr": "Traversez le Haut Atlas et les gorges du Dadès et du Todra jusqu'à Erg Chebbi. Balade à chameau au coucher du soleil, campement sous les étoiles et demi-pension inclus.",
+    "ar": "اعبر الأطلس العالي ومضيقي داديس وتودرا إلى عرق الشبي. رحلة جمل عند الغروب ومخيم تحت النجوم وإقامة بنصف إقامة مشمولة."
+  },
+  "Ait Ben Haddou & Todra Gorge": { "fr": "Aït Ben Haddou & gorges du Todra", "ar": "آيت بن حدو ومضيق تودرا" },
+  "Sunset camel ride in Erg Chebbi": { "fr": "Balade à chameau au coucher du soleil à Erg Chebbi", "ar": "رحلة جمل عند الغروب في عرق الشبي" },
+  "Desert camp & half board": { "fr": "Campement désert & demi-pension", "ar": "مخيم صحراوي ونصف إقامة" },
+
+  "Imlil & High Atlas Mountains (from €20)": { "fr": "Imlil & montagnes du Haut Atlas (dès 20 €)", "ar": "إمل وجبال الأطلس العالي (ابتداءً من 20€)" },
+  "Setti Fatma Waterfalls & Ourika (from €18)": { "fr": "Cascades de Setti Fatma & Ourika (dès 18 €)", "ar": "شلالات ستي فاطمة وأوريكا (ابتداءً من 18€)" },
+  "Agadir Beach & Marina Day Trip (from €30)": { "fr": "Excursion plage & marina d'Agadir (dès 30 €)", "ar": "رحلة شاطئ ومرسى أكادير (ابتداءً من 30€)" },
+  "Casablanca & Hassan II Mosque (from €23)": { "fr": "Casablanca & mosque Hassan II (dès 23 €)", "ar": "الدار البيضاء ومسجد الحسن الثاني (ابتداءً من 23€)" },
+  "Hot Air Balloon over Marrakech (from €65)": { "fr": "Montgolfière au-dessus de Marrakech (dès 65 €)", "ar": "رحلة منطاد فوق مراكش (ابتداءً من 65€)" },
+  "Merzouga Sahara Desert – 3 Days / 2 Nights (from €95)": { "fr": "Sahara de Merzouga – 3 jours / 2 nuits (dès 95 €)", "ar": "صحراء مرزوغة – 3 أيام / ليلتان (ابتداءً من 95€)" },
+
+  "Imlil & High Atlas": { "fr": "Imlil & Haut Atlas", "ar": "إمل والأطلس" },
+  "Setti Fatma Waterfalls": { "fr": "Cascades de Setti Fatma", "ar": "شلالات ستي فاطمة" },
+  "Agadir Beach & Marina": { "fr": "Plage & marina d'Agadir", "ar": "شاطئ ومرسى أكادير" },
+  "Casablanca & Hassan II": { "fr": "Casablanca & Hassan II", "ar": "الدار البيضاء والحسن الثاني" },
+  "Marrakech Hot Air Balloon": { "fr": "Montgolfière à Marrakech", "ar": "منطاد مراكش" },
+  "Merzouga Sahara (3 Days)": { "fr": "Sahara de Merzouga (3 jours)", "ar": "صحراء مرزوغة (3 أيام)" }
 };
   const I18N_ATTR = {
   "Language": {
     "fr": "Langue",
     "ar": "اللغة"
   },
-  "Excursions Marrakech Everyday – Discover the best day trips from Marrakech: Ourika Valley, Ouzoud Waterfalls, Agafay Desert, Essaouira, Ait Ben Haddou & more. Book your adventure directly on WhatsApp.": {
-    "fr": "Excursions Marrakech Everyday — Découvrez les plus belles excursions au départ de Marrakech : vallée de l'Ourika, cascades d'Ouzoud, désert d'Agafay, Essaouira, Aït Ben Haddou et plus encore. Réservez directement sur WhatsApp.",
-    "ar": "إكستكرشنز مراكش إفري داي — اكتشف أجمل الرحلات من مراكش: وادي أوريكا، شلالات أوزود، صحراء أكفاي، الصويرة، آيت بن حدو والمزيد. احجز مغامرتك مباشرة عبر واتساب."
+  "Excursions Marrakech Everyday – Discover the best excursions from Marrakech: Ourika, Ouzoud, Agafay, Essaouira, Imlil, Agadir, hot air balloon, Merzouga Sahara & more. Book directly on WhatsApp.": {
+    "fr": "Excursions Marrakech Everyday — Découvrez les plus belles excursions au départ de Marrakech : Ourika, Ouzoud, Agafay, Essaouira, Imlil, Agadir, montgolfière, Sahara de Merzouga et plus encore. Réservez directement sur WhatsApp.",
+    "ar": "إكستكرشنز مراكش إفري داي — اكتشف أجمل الرحلات من مراكش: أوريكا، أوزود، أكفاي، الصويرة، إمل، أكادير، منطاد، صحراء مرزوغة والمزيد. احجز مغامرتك مباشرة عبر واتساب."
   },
   "Excursions Marrakech Everyday | Authentic Day Trips & Adventures": {
     "fr": "Excursions Marrakech Everyday | Excursions authentiques & aventures",

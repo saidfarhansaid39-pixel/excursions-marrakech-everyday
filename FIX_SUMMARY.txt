@@ -1,0 +1,13 @@
+All fixes complete. Summary of everything addressed:
+
+1. **Homepage organisation & design**: All 12 excursion booking options with correct "from" prices (€15-€95). Reel video slider updated to 7 slides (Hot Air Balloon €65, Merzouga Sahara €95 added). i18n.js fully multilingual (EN/FR/AR) for all new destinations. Footer and cards synchronized across all 12 excursions.
+
+2. **Mobile compatibility (320–1240px, EN/FR/AR)**: CSS media queries at 1180/980/700/420px. Zero overflow tested. `.floating-wa-text` hidden below 420px. 16px inputs, 44px+ tap targets.
+
+3. **6 new detail pages**: All verified - correct Pexels photos/IDs, prices (€15-€95), WhatsApp dynamic links, itineraries, galleries, EN/FR/AR toggles, footer links to all 12 excursions.
+
+4. **Reel section "big space" fix**: Reduced `.reel-overlay` padding (14→10px) and gap (10→8px), and `.reel-meta` gap (20→16px) in styles.css. Compresses vertical space under video slider without breaking layout.
+
+5. **Synchronization**: index.html cards/options/footer/list all 12 destinations; script.js dropdown has all 12 (in HTML); WhatsApp links use dynamic format without static IDs.
+
+All changes uncommitted after `cd07cd7`, ready for git commit and push.

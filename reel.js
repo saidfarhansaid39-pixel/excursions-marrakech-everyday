@@ -26,7 +26,7 @@
       },
       price: '€15',
       href: 'ourika-valley.html',
-      poster: IMG + '38084345/pexels-photo-38084345.jpeg?auto=compress&cs=tinysrgb&w=900',
+      poster: IMG + '35449656/pexels-photo-35449656.jpeg?auto=compress&cs=tinysrgb&w=900',
       video: VID + '17639745/17639745-sd_640_360_25fps.mp4'
     },
     {
@@ -61,19 +61,19 @@
       video: VID + '18980863/18980863-sd_640_360_30fps.mp4'
     },
     {
-      badge: { en: 'Camel Ride', fr: 'Balade à chameau', ar: 'ركوب الجمال' },
-      thumb: { en: 'Camel ride', fr: 'Chameau', ar: 'الجمال' },
-      kicker: { en: 'Golden hour desert activity', fr: 'Activité désert à l’heure dorée', ar: 'نشاط صحراوي عند الغروب' },
-      title: { en: 'Camel Ride at Sunset', fr: 'Balade à chameau au coucher du soleil', ar: 'ركوب الجمال عند الغروب' },
+      badge: { en: 'Hot Air Balloon', fr: 'Montgolfière', ar: 'المنطاد' },
+      thumb: { en: 'Balloon', fr: 'Montgolfière', ar: 'المنطاد' },
+      kicker: { en: 'Fly over the Palmeraie & Atlas', fr: 'Au-dessus de la palmeraie et de l’Atlas', ar: 'فوق بستان النخيل والأطلس' },
+      title: { en: 'Hot Air Balloon over Marrakech', fr: 'Montgolfière au-dessus de Marrakech', ar: 'رحلة منطاد فوق مراكش' },
       desc: {
-        en: 'Slowly cross the desert trails on a camel with a local guide as the light turns gold.',
-        fr: 'Traversez lentement les pistes du désert à chameau avec un guide local lorsque la lumière devient dorée.',
-        ar: 'اعبر مسارات الصحراء ببطء على ظهر جمل مع مرشد محلي بينما تتوهج أشعة الغروب.'
+        en: 'Drift above palm groves and the Red City at sunrise, with a Berber breakfast and flight certificate included.',
+        fr: 'Planez au-dessus des palmiers et de la Ville Rouge au lever du soleil, avec petit-déjeuner berbère et certificat de vol.',
+        ar: 'حلّق فوق بساتين النخيل والمدينة الحمراء عند الشروق مع فطور أمازيغي وشهادة طيران مشمولة.'
       },
-      price: '€20',
-      href: 'agafay-desert.html',
-      poster: IMG + '38243031/pexels-photo-38243031.jpeg?auto=compress&cs=tinysrgb&w=900',
-      video: VID + '34535419/14632512_640_360_60fps.mp4'
+      price: '€65',
+      href: 'marrakech-hot-air-balloon.html',
+      poster: IMG + '38540300/pexels-photo-38540300.jpeg?auto=compress&cs=tinysrgb&w=900',
+      video: VID + '38732575/16455615_640_360_30fps.mp4'
     },
     {
       badge: { en: 'Essaouira', fr: 'Essaouira', ar: 'الصويرة' },
@@ -98,7 +98,7 @@
       desc: {
         en: 'Cross the High Atlas to a UNESCO earthen kasbah, and share mint tea with locals inside the village.',
         fr: 'Franchissez le Haut Atlas jusqu’à une kasbah en terre classée UNESCO et partagez un thé à la menthe avec les habitants.',
-        ar: 'اعبر الأطلس العالي إلى قصبة طينية مصنفة لدى اليونسكو وشارك شاي النعناع مع أهل القرية.'
+        ar: 'اعبر الأطلس العالي إلى قصر طيني مصنّف لدى اليونسكو وشارك شاي النعناع مع أهل القرية.'
       },
       price: '€25',
       href: 'ait-ben-haddou.html',
@@ -106,19 +106,19 @@
       video: VID + '17892876/17892876-sd_640_360_24fps.mp4'
     },
     {
-      badge: { en: 'Palmeraie Quad', fr: 'Quad Palmeraie', ar: 'كواد النخيل' },
-      thumb: { en: 'Quad biking', fr: 'Quad', ar: 'الكواد' },
-      kicker: { en: 'Palm grove & desert tracks', fr: 'Palmeraie et pistes désertiques', ar: 'بستان النخيل ومسارات الصحراء' },
-      title: { en: 'Palmeraie Quad & Camel', fr: 'Quad et chameau dans la Palmeraie', ar: 'الكواد والجمال في بستان النخيل' },
+      badge: { en: 'Merzouga Sahara', fr: 'Sahara de Merzouga', ar: 'صحراء مرزوغة' },
+      thumb: { en: 'Erg Chebbi', fr: 'Erg Chebbi', ar: 'عرق الشبي' },
+      kicker: { en: 'Desert camp under the stars', fr: 'Campement sous les étoiles', ar: 'مخيم تحت النجوم' },
+      title: { en: 'Merzouga Sahara Desert – 3 Days / 2 Nights', fr: 'Sahara de Merzouga – 3 jours / 2 nuits', ar: 'صحراء مرزوغة – 3 أيام / ليلتان' },
       desc: {
-        en: 'Ride a quad bike through palm groves and sandy trails, then slow down for a short camel ride.',
-        fr: 'Pilotez un quad entre les palmiers et les pistes sablonneuses, puis ralentissez pour une courte balade à chameau.',
-        ar: 'قد دراجة رباعية بين بساتين النخيل والمسارات الرملية، ثم استمتع بجولة قصيرة على ظهر جمل.'
+        en: 'Cross the High Atlas, Dades & Todra gorges to Erg Chebbi. Sunset camel ride, desert camp under the stars, and half board included.',
+        fr: 'Traversez le Haut Atlas et les gorges du Dadès et du Todra jusqu\'à Erg Chebbi. Balade à chameau au coucher du soleil, campement sous les étoiles et demi-pension inclus.',
+        ar: 'اعبر الأطلس العالي ومضيقي داديس وتودرا إلى عرق الشبي. رحلة جمل عند الغروب ومخيم تحت النجوم وإقامة بنصف إقامة مشمولة.'
       },
-      price: '€25',
-      href: 'palmeraie-quad.html',
-      poster: IMG + '27549788/pexels-photo-27549788.jpeg?auto=compress&cs=tinysrgb&w=900',
-      video: VID + '35280432/14945980_640_360_25fps.mp4'
+      price: '€95',
+      href: 'merzouga-sahara-3-days.html',
+      poster: IMG + '30099211/pexels-photo-30099211.jpeg?auto=compress&cs=tinysrgb&w=900',
+      video: VID + '30099211/17274131_640_360_30fps.mp4'
     }
   ];
 
@@ -154,6 +154,7 @@
   if (!stage || !video || !thumbs) return;
 
   const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let firstRender = true;
   let current = 0;
   let userPaused = reducedMotion;
   let inView = true;
@@ -205,12 +206,19 @@
     nextBtn.setAttribute('aria-label', ui.next);
     syncPlayState();
 
+    let activeThumb = null;
     thumbs.querySelectorAll('.reel-thumb').forEach(function (btn, i) {
-      btn.classList.toggle('active', i === current);
-      btn.setAttribute('aria-selected', String(i === current));
+      const on = i === current;
+      btn.classList.toggle('active', on);
+      btn.setAttribute('aria-selected', String(on));
       btn.setAttribute('aria-label', tr(SLIDES[i].title, l));
       btn.querySelector('.reel-thumb-label').textContent = tr(SLIDES[i].thumb, l);
+      if (on) activeThumb = btn;
     });
+    if (!firstRender && activeThumb && thumbs.scrollWidth > thumbs.clientWidth) {
+      activeThumb.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'smooth' });
+    }
+    firstRender = false;
   }
 
   function syncPlayState() {

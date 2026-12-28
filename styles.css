@@ -2407,11 +2407,11 @@ html[dir="rtl"] .footer-links a:hover { transform: translateX(-2px); }
 .reel-overlay {
   position: absolute;
   inset: 0;
-  padding: 14px;
+  padding: 10px;
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
-  gap: 10px;
+  gap: 8px;
   pointer-events: none;
   background: linear-gradient(180deg, rgba(3,25,53,.42) 0%, transparent 35%, transparent 70%, rgba(3,25,53,.28) 100%);
 }
@@ -2476,13 +2476,13 @@ html[dir="rtl"] .reel-info { padding: 8px 4px 8px 12px; text-align: right; }
   margin-bottom: 12px;
 }
 .reel-desc { font-size: 15px; line-height: 1.75; color: var(--ink-soft); margin-bottom: 20px; }
-.reel-meta { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+.reel-meta { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
 .reel-price { font-size: 14px; color: var(--ink-muted); }
 .reel-price strong { font-family: var(--serif); font-size: 24px; color: var(--ink); margin-inline: 3px; }
 .reel-thumbs {
   display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
-  gap: 12px;
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  gap: 10px;
   margin-top: 20px;
 }
 .reel-thumb {
@@ -2518,7 +2518,7 @@ html[dir="rtl"] .reel-thumb-label { text-align: right; }
 @media (max-width: 980px) {
   .reel-shell { grid-template-columns: 1fr; gap: 20px; }
   .reel-info { padding: 0 4px; }
-  .reel-thumbs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .reel-thumbs { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
 @media (max-width: 700px) {
   .section-reel { padding: 36px 0 52px; }
@@ -2531,10 +2531,18 @@ html[dir="rtl"] .reel-thumb-label { text-align: right; }
   .reel-desc { font-size: 14px; margin-bottom: 16px; }
   .reel-meta { gap: 12px; }
   .reel-price strong { font-size: 20px; }
-  .reel-thumbs { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .reel-thumbs {
+    display: flex;
+    overflow-x: auto;
+    gap: 8px;
+    padding-bottom: 4px;
+    scroll-snap-type: x proximity;
+    -webkit-overflow-scrolling: touch;
+  }
+  .reel-thumb { flex: 0 0 112px; scroll-snap-align: start; }
   .reel-thumb-label { font-size: 10.5px; }
 }
 @media (max-width: 420px) {
-  .reel-thumbs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .reel-thumb { flex-basis: 98px; }
   .reel-badge { display: none; }
 }
