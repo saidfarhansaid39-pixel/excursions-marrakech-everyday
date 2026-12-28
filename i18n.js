@@ -478,9 +478,9 @@
     "fr": "Discutez avec nous sur WhatsApp",
     "ar": "تحدث معنا عبر واتساب"
   },
-  "Based in the heart of Marrakech": {
-    "fr": "Basés au cœur de Marrakech",
-    "ar": "مقرنا في قلب مراكش"
+  "Ourika Valley, one hour from Marrakech": {
+    "fr": "Vallée de l'Ourika, à une heure de Marrakech",
+    "ar": "وادي أوريكا، على بُعد ساعة من مراكش"
   },
   "“The best way to know Morocco is to feel it — the mountains, the mint tea, the laughter.”": {
     "fr": "« La meilleure façon de connaître le Maroc, c'est de le ressentir — les montagnes, le thé à la menthe, les rires. »",
@@ -682,29 +682,29 @@
     "fr": "Sélectionnez une excursion",
     "ar": "اختر رحلة"
   },
-  "Ourika Valley & Atlas Mountains (from €25)": {
-    "fr": "Vallée de l'Ourika & montagnes de l'Atlas (dès 25 €)",
-    "ar": "وادي أوريكا وجبال الأطلس (ابتداءً من 25€)"
+  "Ourika Valley & Atlas Mountains (from €15)": {
+    "fr": "Vallée de l'Ourika & montagnes de l'Atlas (dès 15 €)",
+    "ar": "وادي أوريكا وجبال الأطلس (ابتداءً من 15€)"
   },
-  "Ouzoud Waterfalls (from €30)": {
-    "fr": "Cascades d'Ouzoud (dès 30 €)",
-    "ar": "شلالات أوزود (ابتداءً من 30€)"
+  "Ouzoud Waterfalls (from €20)": {
+    "fr": "Cascades d'Ouzoud (dès 20 €)",
+    "ar": "شلالات أوزود (ابتداءً من 20€)"
   },
-  "Agafay Desert, Camel Ride & Sunset (from €35)": {
-    "fr": "Désert d'Agafay, chameau & coucher de soleil (dès 35 €)",
-    "ar": "صحراء أكفاي، جمل وغروب (ابتداءً من 35€)"
+  "Agafay Desert, Camel Ride & Sunset (from €20)": {
+    "fr": "Désert d'Agafay, chameau & coucher de soleil (dès 20 €)",
+    "ar": "صحراء أكفاي، جمل وغروب (ابتداءً من 20€)"
   },
-  "Essaouira - The Windy City (from €30)": {
-    "fr": "Essaouira - la ville des vents (dès 30 €)",
-    "ar": "الصويرة – مدينة الرياح (ابتداءً من 30€)"
+  "Essaouira - The Windy City (from €18)": {
+    "fr": "Essaouira - la ville des vents (dès 18 €)",
+    "ar": "الصويرة – مدينة الرياح (ابتداءً من 18€)"
   },
-  "Ait Ben Haddou & Ouarzazate (from €35)": {
-    "fr": "Aït Ben Haddou & Ouarzazate (dès 35 €)",
-    "ar": "آيت بن حدو وورزازات (ابتداءً من 35€)"
+  "Ait Ben Haddou & Ouarzazate (from €25)": {
+    "fr": "Aït Ben Haddou & Ouarzazate (dès 25 €)",
+    "ar": "آيت بن حدو وورزازات (ابتداءً من 25€)"
   },
-  "Palmeraie Quad & Camel Adventure (from €40)": {
-    "fr": "Quad & chameau dans la palmeraie (dès 40 €)",
-    "ar": "مغامرة quad وجمل في النخيل (ابتداءً من 40€)"
+  "Palmeraie Quad & Camel Adventure (from €25)": {
+    "fr": "Quad & chameau dans la palmeraie (dès 25 €)",
+    "ar": "مغامرة quad وجمل في النخيل (ابتداءً من 25€)"
   },
   "Custom / Private tour": {
     "fr": "Visite personnalisée / privée",
