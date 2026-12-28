@@ -2260,3 +2260,81 @@ html[dir="rtl"] .footer-links a:hover { transform: translateX(-2px); }
   .itinerary-time { font-size: 16px; }
   .detail-hero-actions { align-items: flex-start; flex-direction: column; gap: 18px; }
 }
+
+/* ============ MOBILE POLISH ============ */
+/* Detail pages use a text label on the floating WhatsApp button; style it on desktop */
+.floating-wa-text {
+  background: #fff;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 700;
+  padding: 12px 18px;
+  border-radius: 30px 0 0 30px;
+  margin-right: -14px;
+  box-shadow: 0 8px 24px rgba(3,25,53,0.12);
+  white-space: nowrap;
+}
+/* Prevent grid/flex children (especially selects) from forcing horizontal scroll */
+.booking-grid > *,
+.field-row > *,
+.field,
+.detail-layout > *,
+.detail-main,
+.faq-layout > *,
+.about-grid > *,
+.experience-grid > * { min-width: 0; }
+.field-input, .field-select { max-width: 100%; }
+.field-select { text-overflow: ellipsis; }
+
+/* Touch-friendly tap targets and readable form inputs on phones */
+@media (max-width: 700px) {
+  .btn { min-height: 46px; }
+  .btn-small { min-height: 42px; padding: 10px 18px; }
+  .field-input { font-size: 16px; } /* prevents iOS Safari zoom on focus */
+  .filter-btn { min-height: 42px; }
+  .faq-question { min-height: 52px; }
+  .card-details-link, .js-reserve { flex: 1; }
+  .topbar-inner { padding-block: 10px; }
+  .hero { padding: 84px 0 48px; }
+  .hero-title-main { font-size: clamp(34px, 8.5vw, 48px); }
+  .hero-actions { gap: 12px; }
+  .hero-trust { gap: 16px 20px; }
+  .hero-trust-num { font-size: 20px; }
+  .experience-visual { padding: 0 36px 36px 0; }
+  .about-float-card { margin-left: 12px; margin-right: 0; }
+  .floating-wa { right: 14px; bottom: 14px; }
+  .floating-wa-icon { width: 52px; height: 52px; }
+  .floating-wa-icon svg { width: 26px; height: 26px; }
+  .floating-wa-text { display: none; }
+  .detail-hero { padding: 72px 0 44px; }
+  .detail-hero-meta { flex-wrap: wrap; gap: 10px; }
+  .detail-meta-pill { font-size: 12px; }
+  .detail-book-card { padding: 24px 20px; }
+  .detail-gallery { gap: 10px; }
+  .itinerary-item { grid-template-columns: 1fr; gap: 8px; }
+  .itinerary-item::before, .itinerary-item::after { display: none; }
+}
+
+/* Compact header/brand so nothing clips on 320-390px phones */
+@media (max-width: 480px) {
+  .nav-inner { gap: 8px; }
+  .brand { gap: 9px; }
+  .brand-mark { width: 42px; height: 42px; }
+  .brand-main { font-size: 16px; white-space: nowrap; }
+  .brand-sub { font-size: 9px; letter-spacing: 0.16em; margin-top: 4px; }
+  .brand-sub::before { width: 12px; gap: 6px; }
+  .nav-toggle { width: 40px; height: 40px; margin-right: -4px; }
+  .nav-toggle span { width: 22px; }
+  .container { width: min(100% - 32px, var(--container)); }
+  .section { padding: 60px 0; }
+  .card-body { padding: 20px; }
+  .booking-card { padding: 24px 18px; }
+  .booking-direct-wa { width: 46px; height: 46px; }
+  .booking-direct-wa svg { width: 22px; height: 22px; }
+  .booking-direct-digits { font-size: 28px; }
+  .booking-direct-sub { padding-left: 0; }
+  .topbar { font-size: 12px; }
+  .lang-btn { padding: 7px 10px; }
+  .detail-hero-title { font-size: clamp(28px, 8vw, 36px); }
+  .detail-gallery { grid-template-columns: 1fr; }
+}
