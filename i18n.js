@@ -142,6 +142,30 @@
     "fr": "Aucun frais caché",
     "ar": "لا رسوم مخفية"
   },
+  "Excursions in motion": {
+    "fr": "Excursions en mouvement",
+    "ar": "رحلات في الحركة"
+  },
+  "Real moments from": {
+    "fr": "Des moments réels des",
+    "ar": "لحظات حقيقية من"
+  },
+  "Marrakech activities": {
+    "fr": "activités à Marrakech",
+    "ar": "أنشطة مراكش"
+  },
+  "Short clips from the places you’ll actually visit — tap a thumbnail to watch each adventure.": {
+    "fr": "De courtes vidéos des lieux que vous visiterez vraiment — touchez une vignette pour voir chaque aventure.",
+    "ar": "مقاطع قصيرة من الأماكن التي ستزورها فعلياً — اضغط على صورة مصغّرة لمشاهدة كل مغامرة."
+  },
+  "7 short clips": {
+    "fr": "7 courtes vidéos",
+    "ar": "7 مقاطع قصيرة"
+  },
+  "• real places, real activities": {
+    "fr": "• lieux réels, activités réelles",
+    "ar": "• أماكن حقيقية وأنشطة واقعية"
+  },
   "Our excursions": {
     "fr": "Nos excursions",
     "ar": "رحلاتنا"

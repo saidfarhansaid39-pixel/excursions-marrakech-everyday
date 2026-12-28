@@ -156,6 +156,49 @@
     </div>
   </div>
 
+  <!-- Activity video slider -->
+  <section class="section section-reel" id="reel">
+    <div class="container">
+      <div class="section-head section-head-row reveal">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span><span>Excursions in motion</span></p>
+          <h2 class="section-title">Real moments from <span class="title-accent">Marrakech activities</span></h2>
+          <p class="section-lead">Short clips from the places you&rsquo;ll actually visit &mdash; tap a thumbnail to watch each adventure.</p>
+        </div>
+        <div class="section-head-aside">
+          <span class="head-note"><strong>7 short clips</strong> &bull; real places, real activities</span>
+        </div>
+      </div>
+
+      <div class="reel-shell reveal" id="activityReel" aria-roledescription="carousel" aria-label="Marrakech excursion activity videos">
+        <div class="reel-stage" id="reelStage">
+          <video class="reel-video" id="reelVideo" muted loop playsinline preload="metadata" aria-label="Excursion activity video"></video>
+          <div class="reel-overlay">
+            <span class="reel-badge" id="reelBadge">Ourika Valley</span>
+            <div class="reel-controls">
+              <button type="button" class="reel-arrow" id="reelPrev" aria-label="Previous video">&lsaquo;</button>
+              <button type="button" class="reel-toggle" id="reelToggle" aria-label="Pause video" aria-pressed="false">&#10074;&#10074;</button>
+              <button type="button" class="reel-arrow" id="reelNext" aria-label="Next video">&rsaquo;</button>
+            </div>
+          </div>
+          <span class="reel-counter" id="reelCounter">1 / 7</span>
+        </div>
+
+        <div class="reel-info" aria-live="polite">
+          <p class="reel-kicker" id="reelKicker">Atlas Mountains &amp; Berber villages</p>
+          <h3 class="reel-title" id="reelTitle">Ourika Valley &amp; Atlas Mountains</h3>
+          <p class="reel-desc" id="reelDesc">Walk through green valleys, rivers and traditional Berber villages just an hour from Marrakech.</p>
+          <div class="reel-meta">
+            <span class="reel-price"><span id="reelPriceFrom">From</span> <strong id="reelPrice">&euro;15</strong> <span id="reelPriceUnit">/ person</span></span>
+            <a class="btn btn-primary btn-small" id="reelLink" href="ourika-valley.html">Explore excursion</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="reel-thumbs reveal" id="reelThumbs" role="tablist" aria-label="Choose an activity video"></div>
+    </div>
+  </section>
+
   <!-- Excursions -->
   <section class="section section-excursions" id="excursions">
     <div class="container">
@@ -913,5 +956,6 @@
 
   <script src="i18n.js"></script>
   <script src="script.js"></script>
+  <script src="reel.js"></script>
 </body>
 </html>
