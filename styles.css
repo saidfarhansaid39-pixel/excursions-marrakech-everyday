@@ -348,8 +348,9 @@ figure { margin: 0; }
   position: relative;
   z-index: 2;
   max-width: 920px;
-  margin-inline: 0;
+  margin-inline: auto;
   padding-block: 20px;
+  text-align: center;
 }
 .eyebrow {
   display: inline-flex;
@@ -371,13 +372,14 @@ figure { margin: 0; }
 }
 .eyebrow-light { color: #FFD79A; }
 .eyebrow-center { justify-content: center; }
-.hero-eyebrow { color: #D9E8F5; margin-bottom: 28px; }
+.hero-eyebrow { color: #D9E8F5; margin-bottom: 28px; justify-content: center; }
 
 .hero-title {
   font-family: var(--serif);
   line-height: 1.06;
   letter-spacing: -0.02em;
   margin-bottom: 28px;
+  margin-inline: auto;
   max-width: 980px;
 }
 .hero-title-top {
@@ -404,12 +406,14 @@ figure { margin: 0; }
   line-height: 1.85;
   color: #DCE8F4;
   max-width: 680px;
+  margin-inline: auto;
   margin-bottom: 36px;
 }
 .hero-lead strong { color: #fff; font-weight: 600; }
 .hero-actions {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 16px;
   flex-wrap: wrap;
   margin-bottom: 44px;
@@ -418,11 +422,13 @@ figure { margin: 0; }
 .hero-trust {
   display: flex;
   align-items: flex-start;
+  justify-content: center;
   gap: 28px;
   flex-wrap: wrap;
   padding-top: 28px;
   border-top: 1px solid rgba(255,255,255,0.2);
   max-width: 760px;
+  margin-inline: auto;
 }
 .hero-trust-item { min-width: 90px; }
 .hero-trust-num {
