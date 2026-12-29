@@ -8,7 +8,7 @@
   // ==========================================
   // CONFIG — change the number here if needed
   // ==========================================
-  const WHATSAPP_NUMBER = '017460729'; // The WhatsApp number provided by the business
+  const WHATSAPP_NUMBER = '0617460729'; // The WhatsApp number provided by the business
   const BUSINESS_NAME = 'Excursions Marrakech Everyday';
 
   // Build a WhatsApp-ready number. If it starts with 0, assume Morocco (+212) and drop the 0.
@@ -23,7 +23,7 @@
     return digits;
   }
 
-  const WA_NUMBER_INTL = buildWaNumber(WHATSAPP_NUMBER);
+  const WA_NUMBER_INTL = '212617460729';
 
   // i18n helper for WhatsApp message pieces (falls back to English)
   const I18N_WA_FALLBACK = {
